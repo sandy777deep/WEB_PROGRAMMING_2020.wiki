@@ -18,6 +18,11 @@
 ![](https://github.com/sandy777deep/WEB_PROGRAMMING_2020/blob/master/Web/Documents/ICP7/screenshot/Edit_Book_TS2.PNG)
 ### Css
 ![](https://github.com/sandy777deep/WEB_PROGRAMMING_2020/blob/master/Web/Documents/ICP7/screenshot/Edit_Book_Css.PNG)
+
+### UI
+![](https://github.com/sandy777deep/WEB_PROGRAMMING_2020/blob/master/Web/Documents/ICP7/screenshot/Book_DisplayInUi.PNG)
+### UI Css
+![](https://github.com/sandy777deep/WEB_PROGRAMMING_2020/blob/master/Web/Documents/ICP7/screenshot/Book_DisplayInUI_css.PNG)
 ### Output:
 ### UI
 ![](https://github.com/sandy777deep/WEB_PROGRAMMING_2020/blob/master/Web/Documents/ICP7/screenshot/AddedBookUI.png)
